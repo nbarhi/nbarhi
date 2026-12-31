@@ -23,7 +23,7 @@
 - Assembly (ASM)
 - Node.js
 - Cryptographic Analysis
-- Frontend & Backend Design
+- Fullstack
 
 ### Previous Projects
 
