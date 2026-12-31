@@ -1,16 +1,45 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**nbarhi/nbarhi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# nbarhi
 
-Here are some ideas to get you started:
+**Reverse Engineer · Cybersecurity · Coding**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![ASM](https://img.shields.io/badge/ASM-6E4C13?style=for-the-badge&logo=assemblyscript&logoColor=white)
+
+</div>
+
+---
+
+### Working With
+
+- Captcha Solving
+- AI Pooling
+- System Internals
+- C++
+- Rust
+- Assembly (ASM)
+- Cryptographic Analysis
+
+### Previous Projects
+
+**Riot Vanguard 1.19.4.11 — Instruction-Level Reverse Engineering**
+
+- Reversed the VGC ↔ game IPC channel and the Action-3/4/7/9 gateway protocol.
+- Analyzed the RSA-OAEP, AES-GCM, and ChaCha20-Poly1305 envelope layers.
+- Devirtualized the Griffin register VM and performed per-task Action-9 cryptographic analysis.
+
+### Interests
+
+- Virtualization
+- Automation
+- Kernel Development
+
+---
+
+<div align="center">
+
+![Discord](https://img.shields.io/badge/Discord-nbarhi-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+
+</div>
